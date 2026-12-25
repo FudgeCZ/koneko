@@ -9,8 +9,8 @@
 ## Stáhnout
 | Kanál | Pro koho | Odkaz |
 |---|---|---|
-| **Stabilní** | běžné používání | [Poslední vydání](https://github.com/FudgeCZ/koneko/releases/latest) — stabilní verze zatím nese původní název GameDock; na Koneko se aktualizuje sama, až vyjde stabilní 1.0.0 |
-| **Preview** | nové funkce dřív, můžou mít chyby | [Preview](https://github.com/FudgeCZ/koneko/releases/tag/dev) → `Koneko-Launcher-Setup-<verze>-x64.exe` (teď **Koneko 1.0.0**) |
+| **Stabilní** | běžné používání | [Poslední vydání](https://github.com/FudgeCZ/koneko/releases/latest) → `Koneko-Launcher-Setup-<verze>-x64.exe`. GameDock 0.9 se na Koneko aktualizuje sám |
+| **Preview** | nové funkce dřív, můžou mít chyby | [Preview](https://github.com/FudgeCZ/koneko/releases/tag/dev) → `Koneko-Launcher-Setup-<verze>-x64.exe` |
 
 Windows 10 nebo 11 (64bit). Zdarma, česky i anglicky. Aplikace se aktualizuje sama; kanál přepneš v *Nastavení → Aktualizace a podpora → Kanál aktualizací*.
 
@@ -34,7 +34,7 @@ Tento repozitář obsahuje jen vydání (instalátory a soubory pro automatické
 **Koneko** (formerly GameDock) is a free game launcher for Windows 10/11: one library for games from the AnkerGames, Online-Fix and Repack-Games catalogues, your disk and Steam — with delta updates (only changed files; for Unreal Engine games only the changed parts of the big game package), a mod manager (Steam Workshop, Thunderstore, Nexus Mods), save backups with cloud sync, friends, gamepad support and Czech/English UI.
 
 - **Website:** [fudgecz.github.io/koneko-launcher/en/](https://fudgecz.github.io/koneko-launcher/en/)
-- **Download:** [Stable](https://github.com/FudgeCZ/koneko/releases/latest) (still named GameDock; updates itself to Koneko once 1.0.0 is stable) · [Preview](https://github.com/FudgeCZ/koneko/releases/tag/dev) (Koneko 1.0.0, new features first, may have bugs)
+- **Download:** [Stable](https://github.com/FudgeCZ/koneko/releases/latest) (GameDock 0.9 updates itself to Koneko) · [Preview](https://github.com/FudgeCZ/koneko/releases/tag/dev) (new features first, may have bugs)
 - [Privacy](https://fudgecz.github.io/koneko-launcher/privacy.html) · [Terms](https://fudgecz.github.io/koneko-launcher/terms.html)
 
 This repository only hosts releases; the source code is not public.
